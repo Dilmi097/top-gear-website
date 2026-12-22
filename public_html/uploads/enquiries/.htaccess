@@ -1,0 +1,5 @@
+# Customer photos: reachable only by their private link, never listed or indexed by search engines.
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noimageindex"
+  Header set Cache-Control "private, max-age=86400"
+</IfModule>

@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Disallow: /whatsapp.php
+Disallow: /includes/
+Disallow: /uploads/enquiries/
+
+# Search and AI assistants are welcome to read and cite this site.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /whatsapp.php
+Disallow: /includes/
+Disallow: /uploads/enquiries/
+
+Sitemap: https://www.topgearperformance.lk/sitemap.xml

@@ -1,0 +1,31 @@
+# ---- Secrets (never commit) ----
+topgear-private/config.php
+
+# ---- Admin password reset helper (temporary, never publish) ----
+reset-admin.php
+
+# ---- Large raw originals (not needed to run the site) ----
+topgear-private/source-photos/
+
+# ---- Live user data: keep folders, ignore uploaded content ----
+public_html/uploads/enquiries/*
+public_html/uploads/work/*
+!public_html/uploads/**/.keep
+!public_html/uploads/**/.htaccess
+
+# ---- Build / deploy artifacts ----
+*.zip
+topgear-public_html.zip
+
+# ---- Working documents (client content, not code) ----
+*.docx
+*.pdf
+~$*
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
